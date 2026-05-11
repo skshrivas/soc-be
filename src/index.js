@@ -1,3 +1,6 @@
+import dotenv from "dotenv";
+
+dotenv.config();
 import { openDb, ensureAnalystUser } from "./db.js";
 import { createApp } from "./app.js";
 
