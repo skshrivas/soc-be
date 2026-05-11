@@ -1,0 +1,11 @@
+# When this folder is its own Git repository root, keep junk out of commits.
+node_modules/
+
+# Lockfile not used in this repo (see .npmrc)
+package-lock.json
+
+# Local SQLite & env
+*.db
+*.db-wal
+*.db-shm
+.env
